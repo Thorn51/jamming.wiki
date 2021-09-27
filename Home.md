@@ -7,8 +7,7 @@ Jamming is a React project created in the Code Academy Web Development career pa
 ### Multiple Playlists - September 2021
 
 #### Status 
-In Process
-
+In Process -> https://github.com/Thorn51/jamming/projects/1
 
 #### OBJECTIVE
 To give users the ability to update all of their Spotify playlists and save them to Spotify.
